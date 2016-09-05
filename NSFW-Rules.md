@@ -1,1 +1,1 @@
-asd
+[Direct NSFW (+18) Link](http://www.forums.wordnerdmemoir.com/viewtopic.php?f=44&t=23)
