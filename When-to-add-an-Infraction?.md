@@ -1,1 +1,0 @@
-Any infraction should be added to the issues page. Even minor infraction add up. 
